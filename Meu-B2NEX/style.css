@@ -1,0 +1,2117 @@
+
+/* =========================================
+   B2NEX — ESTILIZAÇÃO GLOBAL
+   Arquivo: style.css
+   ========================================= */
+
+
+/* =========================================
+   1. FONTES OFICIAIS
+   ========================================= */
+
+@font-face {
+    font-family: "Agrandir";
+    src: url("Fonts/Agrandir-Regular.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Agrandir";
+    src: url("Fonts/Agrandir-TextBold.otf") format("opentype");
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+/* =========================================
+   2. IDENTIDADE VISUAL E CORES
+   ========================================= */
+
+:root {
+    --azul-principal: #1B3554;
+    --azul-secundario: #C0E6FD;
+    --azul-destaque: #5B86B6;
+
+    --branco: #FFFFFF;
+    --cinza-claro: #F5F5F5;
+    --cinza-texto: #777B8B;
+    --preto: #171717;
+
+    --fonte-principal: "Agrandir", sans-serif;
+
+    --largura-conteudo: 1180px;
+    --respiro-lateral: 48px;
+}
+
+
+/* =========================================
+   3. CONFIGURAÇÕES GERAIS
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+    color: var(--preto);
+    background-color: var(--branco);
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+main {
+    width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+strong,
+.botao-principal,
+.botao-secundario {
+    font-weight: 700;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   4. ESTRUTURA E GRID GLOBAL
+   Grid invisível de 12 colunas
+   ========================================= */
+
+.container,
+.solucoes-container,
+.sobre-container {
+    width: calc(100% - (2 * var(--respiro-lateral)));
+    max-width: var(--largura-conteudo);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.grid-12 {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.col-3 {
+    grid-column: span 3;
+}
+
+.col-4 {
+    grid-column: span 4;
+}
+
+.col-6 {
+    grid-column: span 6;
+}
+
+
+/* =========================================
+   5. BANNER PRINCIPAL — HOMEPAGE
+   ========================================= */
+
+#banner {
+    position: relative;
+    width: 100%;
+    min-height: 760px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 120px 13.5% 80px;
+
+    background-image:
+        linear-gradient(
+            rgba(5, 20, 38, 0.48),
+            rgba(5, 20, 38, 0.48)
+        ),
+        url("./Imagens/banner-b2nex.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: var(--branco);
+}
+
+.banner-conteudo {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 850px;
+}
+
+.banner-conteudo h1 {
+    max-width: 790px;
+    margin-bottom: 38px;
+
+    font-size: 58px;
+    line-height: 1.15;
+    font-weight: 700;
+}
+
+.banner-servicos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-bottom: 65px;
+}
+
+.banner-servicos span {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.banner-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 24px;
+}
+
+.botao-principal,
+.botao-secundario {
+    min-height: 61px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 30px;
+
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.botao-principal {
+    background-color: var(--azul-secundario);
+    color: var(--azul-principal);
+}
+
+.botao-principal:hover {
+    background-color: var(--branco);
+}
+
+.botao-secundario {
+    border: 1px solid var(--branco);
+    color: var(--branco);
+}
+
+.botao-secundario:hover {
+    background-color: var(--branco);
+    color: var(--azul-principal);
+}
+
+
+/* =========================================
+   6. CABEÇALHO PRINCIPAL — B2NEX
+   ========================================= */
+
+.cabecalho {
+    position: absolute;
+    top: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+
+    width: min(calc(100% - 48px), 1030px);
+    min-height: 58px;
+
+    padding: 7px 10px 7px 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    background-color: rgba(245, 245, 245, 0.94);
+    border: 1px solid var(--azul-destaque);
+    border-radius: 999px;
+}
+
+.marca-b2nex {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.marca-b2nex img {
+    width: 110px;
+    height: auto;
+    object-fit: contain;
+}
+
+.navegacao-principal {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 38px;
+
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+.navegacao-principal a {
+    color: var(--preto);
+    font-size: 15px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.navegacao-principal .botao-contato {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 24px;
+
+    background-color: var(--azul-secundario);
+    color: var(--azul-principal);
+
+    border-radius: 999px;
+    transition: 0.3s;
+}
+
+.navegacao-principal .botao-contato:hover {
+    background-color: var(--azul-destaque);
+    color: var(--branco);
+}
+
+
+/* =========================================
+   7. SEÇÃO SOLUÇÕES B2NEX
+   ========================================= */
+
+.secao-solucoes {
+    width: 100%;
+    padding: 100px 0;
+    background-color: var(--branco);
+}
+
+.solucoes-introducao {
+    margin-bottom: 38px;
+}
+
+.solucoes-etiqueta,
+.secao-etiqueta {
+    display: block;
+    margin-bottom: 14px;
+
+    color: var(--azul-destaque);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.solucoes-introducao h2 {
+    max-width: 850px;
+    margin-bottom: 12px;
+
+    color: var(--azul-principal);
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.2;
+}
+
+.solucoes-introducao h2 span {
+    color: var(--azul-destaque);
+}
+
+.solucoes-introducao p {
+    color: var(--cinza-texto);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   8. CARDS DE SOLUÇÕES
+   Grid de 12 colunas
+   ========================================= */
+
+.solucoes-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.card-solucao {
+    grid-column: span 4;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    padding: 20px 16px;
+
+    background-color: #5B586F;
+    border-radius: 10px;
+    color: var(--branco);
+}
+
+.card-solucao img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 7px;
+    margin-bottom: 14px;
+}
+
+.card-solucao h3 {
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+.card-solucao p {
+    margin-bottom: 20px;
+    color: var(--branco);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.card-solucao a {
+    align-self: center;
+    margin-top: auto;
+    padding: 9px 18px;
+
+    color: var(--branco);
+    font-size: 13px;
+    font-weight: 700;
+
+    border: 1px solid var(--branco);
+    border-radius: 999px;
+
+    transition: 0.3s;
+}
+
+.card-solucao a:hover {
+    background-color: var(--branco);
+    color: var(--azul-principal);
+}
+
+
+/* =========================================
+   9. SEÇÃO SOBRE A B2NEX
+   ========================================= */
+
+.secao-sobre {
+    width: 100%;
+    padding: 110px 0;
+
+    background-color: var(--azul-principal);
+    color: var(--azul-secundario);
+}
+
+.sobre-container {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    align-items: center;
+    gap: 48px;
+}
+
+.sobre-conteudo {
+    grid-column: span 5;
+}
+
+.sobre-etiqueta {
+    display: block;
+    margin-bottom: 20px;
+
+    color: var(--azul-destaque);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.sobre-conteudo h2 {
+    margin-bottom: 24px;
+    color: var(--azul-secundario);
+
+    font-size: clamp(32px, 3.5vw, 46px);
+    line-height: 1.18;
+}
+
+.sobre-conteudo p {
+    margin-bottom: 18px;
+    color: var(--branco);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.sobre-botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 50px;
+    margin-top: 16px;
+    padding: 0 25px;
+
+    background-color: var(--azul-secundario);
+    color: var(--azul-principal);
+
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.sobre-botao:hover {
+    background-color: var(--branco);
+    transform: translateY(-2px);
+}
+
+.sobre-imagem {
+    grid-column: span 7;
+
+    width: 100%;
+    min-width: 0;
+    height: 480px;
+
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.sobre-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =========================================
+   10. SEÇÃO RESULTADOS PARA O NEGÓCIO
+   ========================================= */
+
+.secao-resultados {
+    padding: 105px 0;
+    background-color: var(--cinza-claro);
+}
+
+.resultados-introducao {
+    max-width: 760px;
+    margin-bottom: 42px;
+}
+
+.resultados-introducao h2,
+.conteudos-introducao h2,
+.faq-introducao h2 {
+    margin-bottom: 16px;
+    color: var(--azul-principal);
+    font-size: clamp(30px, 4vw, 46px);
+    line-height: 1.2;
+}
+
+.resultados-introducao p,
+.conteudos-introducao p,
+.faq-introducao p {
+    color: var(--cinza-texto);
+    font-size: 16px;
+}
+
+.resultados-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.resultado-card {
+    min-width: 0;
+    padding: 28px 22px;
+
+    background-color: var(--branco);
+    border: 1px solid rgba(27, 53, 84, 0.10);
+    border-radius: 12px;
+
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.resultado-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(27, 53, 84, 0.08);
+}
+
+.resultado-numero {
+    display: block;
+    margin-bottom: 25px;
+
+    color: var(--azul-destaque);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.resultado-card h3 {
+    margin-bottom: 12px;
+    color: var(--azul-principal);
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+.resultado-card p {
+    color: var(--cinza-texto);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   11. SEÇÃO CONTEÚDOS
+   ========================================= */
+
+.secao-conteudos {
+    padding: 105px 0;
+    background-color: var(--branco);
+}
+
+.conteudos-introducao {
+    max-width: 760px;
+    margin-bottom: 42px;
+}
+
+.conteudos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.conteudo-card {
+    min-width: 0;
+    min-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 30px 26px;
+
+    background-color: var(--azul-principal);
+    border-radius: 12px;
+    color: var(--branco);
+
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.conteudo-card:hover {
+    transform: translateY(-5px);
+    background-color: #24466D;
+}
+
+.conteudo-categoria {
+    margin-bottom: 25px;
+    color: var(--azul-secundario);
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.conteudo-card h3 {
+    margin-bottom: 14px;
+    color: var(--branco);
+
+    font-size: 21px;
+    line-height: 1.35;
+}
+
+.conteudo-card p {
+    margin-bottom: 25px;
+    color: rgba(255, 255, 255, 0.82);
+
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.conteudo-card a {
+    margin-top: auto;
+    color: var(--azul-secundario);
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.conteudo-card a:hover {
+    color: var(--branco);
+}
+
+
+/* =========================================
+   12. SEÇÃO PERGUNTAS FREQUENTES
+   GEO: respostas diretas e organizadas
+   ========================================= */
+
+.secao-faq {
+    padding: 105px 0;
+    background-color: var(--cinza-claro);
+}
+
+.faq-container {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: start;
+    gap: 70px;
+}
+
+.faq-introducao {
+    max-width: 390px;
+}
+
+.faq-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.faq-item {
+    padding: 0 22px;
+
+    background-color: var(--branco);
+    border: 1px solid rgba(27, 53, 84, 0.10);
+    border-radius: 10px;
+}
+
+.faq-item summary {
+    position: relative;
+    padding: 21px 30px 21px 0;
+
+    color: var(--azul-principal);
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+
+    color: var(--azul-destaque);
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item p {
+    padding: 0 0 22px;
+    color: var(--cinza-texto);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   13. SEÇÃO CONTATO
+   ========================================= */
+
+.secao-contato {
+    padding: 95px 0;
+    background-color: var(--azul-principal);
+    color: var(--branco);
+}
+
+.contato-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.contato-container .secao-etiqueta {
+    color: var(--azul-secundario);
+}
+
+.contato-container h2 {
+    max-width: 800px;
+    margin-bottom: 18px;
+
+    color: var(--branco);
+    font-size: clamp(32px, 4.5vw, 52px);
+    line-height: 1.15;
+}
+
+.contato-container p {
+    max-width: 690px;
+    margin-bottom: 30px;
+
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 16px;
+}
+
+.contato-botao {
+    min-height: 54px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 26px;
+
+    background-color: var(--azul-secundario);
+    color: var(--azul-principal);
+
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.contato-botao:hover {
+    background-color: var(--branco);
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   14. RODAPÉ
+   ========================================= */
+
+.rodape {
+    padding: 38px 0;
+    background-color: #10263E;
+    color: var(--branco);
+}
+
+.rodape-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.rodape-marca img {
+    width: 105px;
+    height: auto;
+    object-fit: contain;
+}
+
+.rodape-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 22px;
+}
+
+.rodape-links a {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 13px;
+    transition: color 0.3s;
+}
+
+.rodape-links a:hover {
+    color: var(--azul-secundario);
+}
+
+.rodape-copyright {
+    width: 100%;
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 12px;
+}
+
+
+/* =========================================
+   15. TABLET
+   ========================================= */
+
+@media (max-width: 1024px) {
+
+    :root {
+        --respiro-lateral: 32px;
+    }
+
+    .grid-12 {
+        gap: 18px;
+    }
+
+    .col-4,
+    .col-3 {
+        grid-column: span 6;
+    }
+
+    #banner {
+        min-height: 650px;
+        padding: 110px 7% 70px;
+    }
+
+    .banner-conteudo h1 {
+        font-size: 44px;
+    }
+
+    .cabecalho {
+        width: calc(100% - 32px);
+        padding-left: 18px;
+        gap: 14px;
+    }
+
+    .marca-b2nex img {
+        width: 90px;
+    }
+
+    .navegacao-principal {
+        gap: 14px;
+    }
+
+    .navegacao-principal a {
+        font-size: 12px;
+    }
+
+    .navegacao-principal .botao-contato {
+        min-height: 42px;
+        padding: 0 14px;
+    }
+
+    .card-solucao {
+        grid-column: span 6;
+    }
+
+    .sobre-container {
+        gap: 28px;
+    }
+
+    .sobre-conteudo {
+        grid-column: span 6;
+    }
+
+    .sobre-imagem {
+        grid-column: span 6;
+        height: 400px;
+    }
+
+    .sobre-conteudo h2 {
+        font-size: 34px;
+    }
+
+    .sobre-conteudo p {
+        font-size: 14px;
+    }
+
+    .resultados-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .faq-container {
+        grid-template-columns: 1fr 1.3fr;
+        gap: 35px;
+    }
+
+    .rodape-container {
+        gap: 22px;
+    }
+
+    .rodape-links {
+        gap: 14px;
+    }
+}
+
+
+/* =========================================
+   16. CELULAR
+   Grid de 4 colunas
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    :root {
+        --respiro-lateral: 20px;
+    }
+
+    .container,
+    .solucoes-container,
+    .sobre-container {
+        width: calc(100% - (2 * var(--respiro-lateral)));
+    }
+
+    .grid-12 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .col-6,
+    .col-4,
+    .col-3 {
+        grid-column: span 4;
+    }
+
+    #banner {
+        min-height: 650px;
+        padding: 100px 6% 60px;
+        background-position: center;
+    }
+
+    .banner-conteudo h1 {
+        font-size: 34px;
+    }
+
+    .banner-servicos {
+        gap: 14px;
+        margin-bottom: 40px;
+    }
+
+    .banner-servicos span {
+        font-size: 10px;
+    }
+
+    .banner-botoes {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+    }
+
+    .botao-principal,
+    .botao-secundario {
+        width: 100%;
+        padding: 0 15px;
+        font-size: 14px;
+    }
+
+    .cabecalho {
+        top: 12px;
+        width: calc(100% - 24px);
+        min-height: auto;
+
+        padding: 9px 12px;
+        gap: 8px;
+
+        border-radius: 22px;
+        align-items: flex-start;
+    }
+
+    .marca-b2nex img {
+        width: 70px;
+    }
+
+    .navegacao-principal {
+        flex: 1;
+        justify-content: flex-end;
+        gap: 8px 12px;
+        flex-wrap: wrap;
+    }
+
+    .navegacao-principal a {
+        font-size: 10px;
+    }
+
+    .navegacao-principal .botao-contato {
+        min-height: 30px;
+        padding: 0 10px;
+    }
+
+    .secao-solucoes {
+        padding: 65px 0;
+    }
+
+    .solucoes-introducao h2 {
+        font-size: 30px;
+    }
+
+    .solucoes-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .card-solucao {
+        grid-column: span 4;
+    }
+
+    .card-solucao img {
+        height: 180px;
+    }
+
+    .card-solucao h3 {
+        font-size: 19px;
+    }
+
+    .card-solucao p {
+        font-size: 14px;
+    }
+
+    .secao-sobre {
+        padding: 70px 0;
+    }
+
+    .sobre-container {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 32px;
+    }
+
+    .sobre-conteudo {
+        grid-column: span 4;
+    }
+
+    .sobre-conteudo h2 {
+        font-size: 32px;
+    }
+
+    .sobre-conteudo p {
+        font-size: 15px;
+    }
+
+    .sobre-imagem {
+        grid-column: span 4;
+        height: 280px;
+    }
+
+    .secao-resultados,
+    .secao-conteudos,
+    .secao-faq {
+        padding: 70px 0;
+    }
+
+    .resultados-introducao h2,
+    .conteudos-introducao h2,
+    .faq-introducao h2 {
+        font-size: 30px;
+    }
+
+    .resultados-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .resultado-card {
+        padding: 24px 20px;
+    }
+
+    .resultado-numero {
+        margin-bottom: 16px;
+    }
+
+    .conteudos-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .conteudo-card {
+        min-height: 260px;
+        padding: 25px 22px;
+    }
+
+    .conteudo-card h3 {
+        font-size: 19px;
+    }
+
+    .faq-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .faq-introducao {
+        max-width: 100%;
+    }
+
+    .faq-item {
+        padding: 0 17px;
+    }
+
+    .faq-item summary {
+        font-size: 14px;
+    }
+
+    .faq-item p {
+        font-size: 13px;
+    }
+
+    .secao-contato {
+        padding: 70px 0;
+    }
+
+    .contato-container h2 {
+        font-size: 32px;
+    }
+
+    .contato-container p {
+        font-size: 14px;
+    }
+
+    .contato-botao {
+        width: 100%;
+        padding: 0 15px;
+        font-size: 13px;
+    }
+
+    .rodape {
+        padding: 32px 0;
+    }
+
+    .rodape-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+
+    .rodape-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px 25px;
+    }
+
+    .rodape-copyright {
+        font-size: 11px;
+    }
+}
+
+/* =====================================================
+   B2NEX — PÁGINAS DE SERVIÇOS
+   Estilos da página Internet Empresarial
+   ===================================================== */
+
+
+/* =====================================================
+   1. CABEÇALHO DAS PÁGINAS DE SERVIÇOS
+   ===================================================== */
+
+.header {
+    width: 100%;
+    background-color: var(--branco, #FFFFFF);
+    padding: 18px var(--respiro-lateral, 48px);
+}
+
+.header-content {
+    max-width: var(--largura-conteudo, 1180px);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.logo img {
+    width: 145px;
+    height: auto;
+    display: block;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav a {
+    color: var(--azul-principal, #1B3554);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav a:hover {
+    color: var(--azul-destaque, #5B86B6);
+}
+
+
+/* =====================================================
+   2. BOTÕES
+   ===================================================== */
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 26px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.button-primary {
+    background-color: var(--azul-principal, #1B3554);
+    color: #FFFFFF;
+}
+
+.button-primary:hover {
+    background-color: var(--azul-destaque, #5B86B6);
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   3. BANNER PRINCIPAL DA SOLUÇÃO
+   ===================================================== */
+
+.service-hero {
+    background-color: var(--azul-principal, #1B3554);
+    color: #FFFFFF;
+    padding: 85px 0;
+}
+
+.service-hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.service-hero-text {
+    max-width: 540px;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--azul-destaque, #5B86B6);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.service-hero .section-label {
+    color: var(--azul-secundario, #C0E6FD);
+}
+
+.service-hero h1 {
+    color: #FFFFFF;
+    font-size: 52px;
+    line-height: 1.1;
+    margin-bottom: 24px;
+}
+
+.service-hero p {
+    color: #E5EDF5;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 32px;
+}
+
+.service-hero-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 18px;
+    display: block;
+}
+
+
+/* =====================================================
+   4. APRESENTAÇÃO DA SOLUÇÃO
+   ===================================================== */
+
+.service-intro {
+    background-color: #FFFFFF;
+    text-align: center;
+}
+
+.service-intro .container {
+    max-width: 900px;
+}
+
+.service-intro h2 {
+    color: var(--azul-principal, #1B3554);
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+.service-intro p {
+    color: var(--cinza-texto, #777B8B);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   5. BENEFÍCIOS DA SOLUÇÃO
+   ===================================================== */
+
+.service-benefits {
+    background-color: var(--cinza-claro, #F5F5F5);
+}
+
+.service-benefits h2 {
+    color: var(--azul-principal, #1B3554);
+    font-size: 36px;
+    max-width: 700px;
+    margin-bottom: 45px;
+}
+
+.service-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.service-benefit-card {
+    background-color: #FFFFFF;
+    padding: 30px 24px;
+    border-radius: 16px;
+    min-height: 210px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(27, 53, 84, 0.10);
+}
+
+.service-benefit-card h3 {
+    color: var(--azul-principal, #1B3554);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.service-benefit-card p {
+    color: var(--cinza-texto, #777B8B);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   6. APLICAÇÕES DA INTERNET EMPRESARIAL
+   ===================================================== */
+
+.service-applications {
+    background-color: #FFFFFF;
+}
+
+.service-applications .container {
+    max-width: 900px;
+}
+
+.service-applications h2 {
+    color: var(--azul-principal, #1B3554);
+    font-size: 36px;
+    margin-bottom: 22px;
+}
+
+.service-applications p {
+    color: var(--cinza-texto, #777B8B);
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.service-applications ul {
+    padding-left: 24px;
+}
+
+.service-applications li {
+    color: var(--azul-principal, #1B3554);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+
+/* =====================================================
+   7. PERGUNTAS FREQUENTES
+   ===================================================== */
+
+.service-faq {
+    background-color: var(--cinza-claro, #F5F5F5);
+}
+
+.service-faq .container {
+    max-width: 900px;
+}
+
+.service-faq h2 {
+    color: var(--azul-principal, #1B3554);
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+.service-faq details {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 22px 25px;
+    margin-bottom: 14px;
+}
+
+.service-faq summary {
+    color: var(--azul-principal, #1B3554);
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.service-faq details p {
+    color: var(--cinza-texto, #777B8B);
+    font-size: 15px;
+    line-height: 1.7;
+    margin-top: 18px;
+}
+
+
+/* =====================================================
+   8. CHAMADA PARA CONTATO
+   ===================================================== */
+
+.service-cta {
+    background-color: var(--azul-principal, #1B3554);
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.service-cta .container {
+    max-width: 800px;
+}
+
+.service-cta h2 {
+    color: #FFFFFF;
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.service-cta p {
+    color: #E5EDF5;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+
+/* =====================================================
+   9. RODAPÉ DAS PÁGINAS DE SERVIÇOS
+   ===================================================== */
+
+.footer {
+    background-color: #102840;
+    color: #FFFFFF;
+    padding: 45px var(--respiro-lateral, 48px);
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.footer p {
+    color: #D6E0EA;
+    font-size: 14px;
+}
+
+.footer a:not(.logo) {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer a:not(.logo):hover {
+    color: var(--azul-secundario, #C0E6FD);
+}
+
+
+/* =====================================================
+   10. RESPONSIVIDADE — TABLETS
+   ===================================================== */
+
+@media (max-width: 1024px) {
+
+    .header {
+        padding: 18px 32px;
+    }
+
+    .header-content {
+        gap: 18px;
+    }
+
+    .nav {
+        gap: 18px;
+    }
+
+    .service-hero {
+        padding: 65px 0;
+    }
+
+    .service-hero-content {
+        gap: 35px;
+    }
+
+    .service-hero h1 {
+        font-size: 42px;
+    }
+
+    .service-hero-image img {
+        height: 320px;
+    }
+
+    .service-benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-intro h2,
+    .service-benefits h2,
+    .service-applications h2,
+    .service-faq h2,
+    .service-cta h2 {
+        font-size: 30px;
+    }
+
+}
+
+
+/* =====================================================
+   11. RESPONSIVIDADE — CELULARES
+   ===================================================== */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 18px 20px;
+    }
+
+    .header-content {
+        flex-wrap: wrap;
+    }
+
+    .logo img {
+        width: 120px;
+    }
+
+    .nav {
+        width: 100%;
+        order: 3;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .nav a {
+        font-size: 12px;
+    }
+
+    .header .button {
+        padding: 11px 16px;
+        font-size: 12px;
+    }
+
+    .service-hero {
+        padding: 50px 0;
+    }
+
+    .service-hero-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .service-hero h1 {
+        font-size: 36px;
+    }
+
+    .service-hero p {
+        font-size: 16px;
+    }
+
+    .service-hero-image img {
+        height: 240px;
+    }
+
+    .service-intro h2,
+    .service-benefits h2,
+    .service-applications h2,
+    .service-faq h2,
+    .service-cta h2 {
+        font-size: 27px;
+    }
+
+    .service-benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-benefit-card {
+        min-height: auto;
+    }
+
+    .service-applications li {
+        font-size: 15px;
+    }
+
+    .service-faq details {
+        padding: 18px;
+    }
+
+    .service-faq summary {
+        font-size: 14px;
+    }
+
+    .footer {
+        padding: 35px 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+/* =====================================================
+   CORREÇÃO DE ESPAÇAMENTO — INTERNET EMPRESARIAL
+   Ajustes exclusivos das seções da página de serviço
+   ===================================================== */
+
+/* Espaçamento entre as seções */
+.service-intro,
+.service-benefits,
+.service-applications,
+.service-faq,
+.service-cta {
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+/* Evita que os conteúdos fiquem encostados nas laterais */
+.service-intro .container,
+.service-benefits .container,
+.service-applications .container,
+.service-faq .container,
+.service-cta .container {
+    width: calc(100% - 96px);
+    max-width: 1180px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Espaçamento dos títulos */
+.service-intro h2,
+.service-benefits h2,
+.service-applications h2,
+.service-faq h2,
+.service-cta h2 {
+    margin-bottom: 28px;
+}
+
+/* Espaçamento entre textos e elementos */
+.service-intro p,
+.service-applications p {
+    margin-bottom: 24px;
+}
+
+/* Distância entre os cards de benefícios */
+.service-benefits-grid {
+    gap: 24px;
+}
+
+/* Espaçamento entre perguntas frequentes */
+.service-faq details {
+    margin-bottom: 18px;
+    padding: 24px 28px;
+}
+
+/* Espaçamento interno das respostas */
+.service-faq details p {
+    margin-top: 18px;
+    margin-bottom: 0;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .service-intro,
+    .service-benefits,
+    .service-applications,
+    .service-faq,
+    .service-cta {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .service-intro .container,
+    .service-benefits .container,
+    .service-applications .container,
+    .service-faq .container,
+    .service-cta .container {
+        width: calc(100% - 64px);
+    }
+}
+
+/* Celular */
+@media (max-width: 600px) {
+    .service-intro,
+    .service-benefits,
+    .service-applications,
+    .service-faq,
+    .service-cta {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .service-intro .container,
+    .service-benefits .container,
+    .service-applications .container,
+    .service-faq .container,
+    .service-cta .container {
+        width: calc(100% - 40px);
+    }
+
+    .service-intro h2,
+    .service-benefits h2,
+    .service-applications h2,
+    .service-faq h2,
+    .service-cta h2 {
+        margin-bottom: 20px;
+    }
+
+    .service-faq details {
+        padding: 18px;
+    }
+}
+
+/* =====================================================
+   B2NEX — AMPLIAÇÃO VISUAL DO SITE
+
+   Homepage + Internet Empresarial
+
+   UX/UI: melhor aproveitamento da tela,
+   aumento da tipografia e dos componentes.
+
+   Fontes: Agrandir Regular e Agrandir Text Bold.
+   ===================================================== */
+
+@media (min-width: 1025px) {
+
+    /* =========================================
+       1. LARGURA GLOBAL DO SITE
+       ========================================= */
+
+    :root {
+        --largura-conteudo: 1520px;
+        --respiro-lateral: clamp(48px, 5vw, 96px);
+    }
+
+
+    /* =========================================
+       2. CABEÇALHO DAS DUAS PÁGINAS
+       ========================================= */
+
+    .cabecalho {
+        width: min(
+            calc(100% - 2 * var(--respiro-lateral)),
+            1320px
+        );
+
+        min-height: 68px;
+    }
+
+    .marca-b2nex img {
+        width: 125px;
+    }
+
+    .navegacao-principal {
+        gap: clamp(20px, 2.5vw, 48px);
+    }
+
+    .navegacao-principal a {
+        font-size: 16px;
+    }
+
+    .navegacao-principal .botao-contato {
+        min-height: 50px;
+    }
+
+    .botao-principal,
+    .botao-secundario {
+        min-height: 64px;
+        font-size: 18px;
+    }
+
+
+    /* =========================================
+       3. BANNER PRINCIPAL — HOMEPAGE
+       ========================================= */
+
+    #banner {
+        padding-inline: max(
+            var(--respiro-lateral),
+            calc((100% - var(--largura-conteudo)) / 2)
+        );
+    }
+
+    .banner-conteudo {
+        max-width: 1000px;
+    }
+
+    .banner-conteudo h1 {
+        max-width: 960px;
+        font-size: clamp(48px, 3.8vw, 68px);
+    }
+
+    .banner-servicos span {
+        font-size: 15px;
+    }
+
+
+    /* =========================================
+       4. TÍTULOS DAS SEÇÕES — HOMEPAGE
+       ========================================= */
+
+    .solucoes-introducao h2,
+    .sobre-conteudo h2,
+    .resultados-introducao h2,
+    .conteudos-introducao h2,
+    .faq-introducao h2 {
+        font-size: clamp(36px, 3vw, 54px);
+    }
+
+
+    /* =========================================
+       5. TEXTOS — HOMEPAGE
+       ========================================= */
+
+    .solucoes-introducao p,
+    .sobre-conteudo p,
+    .resultados-introducao p,
+    .conteudos-introducao p,
+    .faq-introducao p {
+        font-size: 19px;
+    }
+
+
+    /* =========================================
+       6. CARDS DA HOMEPAGE
+       ========================================= */
+
+    .solucoes-grid,
+    .resultados-grid,
+    .conteudos-grid {
+        gap: 24px;
+    }
+
+    .card-solucao {
+        padding: 24px;
+    }
+
+    .card-solucao img {
+        height: clamp(180px, 13vw, 250px);
+    }
+
+    .card-solucao h3,
+    .resultado-card h3,
+    .conteudo-card h3 {
+        font-size: 24px;
+    }
+
+    .card-solucao p,
+    .resultado-card p,
+    .conteudo-card p,
+    .faq-item p {
+        font-size: 17px;
+    }
+
+    .card-solucao a,
+    .conteudo-card a {
+        font-size: 16px;
+    }
+
+    .resultado-card {
+        padding: 32px 26px;
+    }
+
+    .conteudo-card {
+        min-height: 340px;
+    }
+
+
+    /* =========================================
+       7. FAQ — HOMEPAGE
+       ========================================= */
+
+    .faq-introducao {
+        max-width: 500px;
+    }
+
+    .faq-item summary {
+        font-size: 19px;
+    }
+
+
+    /* =================================================
+       8. INTERNET EMPRESARIAL — BANNER PRINCIPAL
+       ================================================= */
+
+    body.internet-page .ie-hero h1 {
+        font-size: clamp(48px, 3.8vw, 68px);
+    }
+
+    body.internet-page h2 {
+        font-size: clamp(36px, 3vw, 54px);
+    }
+
+    body.internet-page .ie-hero-description {
+        max-width: 680px;
+        font-size: 21px;
+    }
+
+    body.internet-page .ie-hero-copy {
+        grid-column: 1 / span 6;
+    }
+
+    body.internet-page .ie-hero-visual {
+        grid-column: 7 / span 6;
+    }
+
+    body.internet-page .ie-hero-tags {
+        font-size: 14px;
+    }
+
+
+    /* =========================================
+       9. INTERNET EMPRESARIAL — TEXTOS
+       ========================================= */
+
+    body.internet-page .ie-solution-copy p,
+    body.internet-page .ie-faq-intro p {
+        font-size: 20px;
+    }
+
+    body.internet-page .ie-considerations p,
+    body.internet-page .ie-faq-list p,
+    body.internet-page .ie-banner-result p {
+        font-size: 18px;
+    }
+
+    body.internet-page .ie-faq-list h3,
+    body.internet-page .ie-considerations h4 {
+        font-size: 21px;
+    }
+
+
+    /* =========================================
+       10. INTERNET EMPRESARIAL — CARD +1,4%
+       ========================================= */
+
+    body.internet-page .ie-banner-definition p {
+        font-size: 24px;
+    }
+
+    body.internet-page .ie-statistic {
+        font-size: clamp(58px, 5vw, 90px);
+    }
+
+
+    /* =========================================
+       11. INTERNET EMPRESARIAL — FAQ
+       ========================================= */
+
+    body.internet-page .ie-faq-list article {
+        padding: 30px;
+    }
+
+}
+
+/* =====================================================
+   B2NEX — CABEÇALHO FIXO BRANCO
+   ===================================================== */
+
+.cabecalho {
+    position: fixed;
+
+    top: 24px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 1000;
+
+    background-color: #FFFFFF;
+
+    border: 1px solid rgba(27, 53, 84, 0.08);
+    border-radius: 999px;
+
+    box-shadow: 0 8px 30px rgba(27, 53, 84, 0.12);
+}
+
+/* Cor dos textos da navegação */
+
+.navegacao-principal a:not(.botao-contato) {
+    color: #1B3554;
+}
+
+/* Efeito ao passar o mouse */
+
+.navegacao-principal a:not(.botao-contato):hover {
+    color: #5B86B6;
+}
+
+/* Evita que o cabeçalho cubra os títulos */
+
+html {
+    scroll-padding-top: 130px;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+
+    .cabecalho {
+        top: 16px;
+    }
+
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    .cabecalho {
+        top: 12px;
+    }
+
+    html {
+        scroll-padding-top: 160px;
+    }
+
+}
+
+/* BORDA DO CABEÇALHO */
+
+.cabecalho {
+    border: 4px solid #1B3554;
+    border-radius: 999px;
+}

@@ -1,0 +1,732 @@
+
+/* =====================================================
+   B2NEX — INTERNET EMPRESARIAL
+
+   Estilização exclusiva da página de serviço.
+   Identidade visual herdada do style.css.
+
+   Fontes oficiais:
+   Agrandir Regular — 400
+   Agrandir Text Bold — 700
+
+   Nenhuma regra interfere na homepage.
+   ===================================================== */
+
+
+/* =====================================================
+   1. IDENTIDADE VISUAL E TIPOGRAFIA
+   ===================================================== */
+
+.internet-page {
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+    font-synthesis: none;
+
+    background-color: var(--azul-principal);
+    color: var(--branco);
+}
+
+.internet-page h1,
+.internet-page h2,
+.internet-page h3,
+.internet-page h4,
+.internet-page strong {
+    font-family: var(--fonte-principal);
+    font-weight: 700;
+    color: var(--azul-secundario);
+}
+
+.internet-page p {
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.internet-page h2 {
+    font-size: clamp(30px, 3.5vw, 46px);
+    line-height: 1.18;
+    margin-bottom: 24px;
+}
+
+.internet-page .ie-eyebrow {
+    display: block;
+
+    color: var(--azul-secundario);
+
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    margin-bottom: 24px;
+}
+
+
+/* =====================================================
+   2. GRID E ESTRUTURA
+   UX/UI: grid invisível de 12 colunas
+   ===================================================== */
+
+.internet-page .ie-container {
+    width: calc(100% - (2 * var(--respiro-lateral)));
+    max-width: var(--largura-conteudo);
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.internet-page .ie-hero-grid,
+.internet-page .ie-solution-grid,
+.internet-page .ie-faq-grid,
+.internet-page .ie-solution-banner {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 24px;
+}
+
+
+/* =====================================================
+   3. CABEÇALHO E BOTÕES
+
+   Estilos herdados diretamente do style.css:
+   .cabecalho
+   .marca-b2nex
+   .navegacao-principal
+   .botao-contato
+   .botao-principal
+   ===================================================== */
+
+
+/* =====================================================
+   4. BANNER PRINCIPAL
+   ===================================================== */
+
+.internet-page .ie-hero {
+    width: 100%;
+
+    padding: 155px 0 110px;
+
+    background-color: var(--azul-principal);
+}
+
+.internet-page .ie-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 45px;
+
+    color: var(--branco);
+
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.internet-page .ie-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.internet-page .ie-hero-grid {
+    align-items: center;
+}
+
+.internet-page .ie-hero-copy {
+    grid-column: 1 / span 6;
+    min-width: 0;
+}
+
+.internet-page .ie-hero h1 {
+    font-size: clamp(38px, 4.2vw, 58px);
+    font-weight: 700;
+    line-height: 1.15;
+
+    margin-bottom: 28px;
+}
+
+.internet-page .ie-hero-description {
+    max-width: 540px;
+
+    margin-bottom: 36px;
+
+    color: var(--branco);
+
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+.internet-page .ie-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.internet-page .ie-hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+
+    margin-top: 65px;
+
+    color: var(--azul-secundario);
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+
+/* =====================================================
+   5. IMAGEM PRINCIPAL
+   UX/UI: proporção e enquadramento
+   ===================================================== */
+
+.internet-page .ie-hero-visual {
+    grid-column: 8 / span 5;
+
+    position: relative;
+
+    min-width: 0;
+    width: 100%;
+
+    align-self: start;
+
+    margin: 0;
+}
+
+.internet-page .ie-hero-visual img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: 1.09 / 1;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 18px;
+}
+
+/* Card sobreposto à imagem */
+
+.internet-page .ie-hero-visual figcaption {
+    position: relative;
+
+    width: 84%;
+
+    margin: -55px auto 0;
+    padding: 22px 24px;
+
+    background-color: var(--azul-principal);
+
+    border: 1px solid var(--azul-destaque);
+    border-radius: 14px;
+
+    color: var(--azul-secundario);
+
+    font-family: var(--fonte-principal);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+
+/* =====================================================
+   6. A SOLUÇÃO B2NEX
+   UX/UI: hierarquia visual e espaçamento
+   ===================================================== */
+
+.internet-page .ie-solution {
+    width: 100%;
+
+    padding: 110px 0;
+
+    background-color: var(--azul-principal);
+}
+
+.internet-page .ie-solution-grid {
+    align-items: start;
+}
+
+.internet-page .ie-solution-copy {
+    grid-column: 1 / span 6;
+}
+
+.internet-page .ie-solution-copy p {
+    margin-bottom: 18px;
+
+    color: var(--branco);
+
+    font-weight: 400;
+}
+
+.internet-page .ie-considerations {
+    grid-column: 8 / span 5;
+
+    padding-top: 25px;
+}
+
+.internet-page .ie-considerations h3 {
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.3;
+
+    margin-bottom: 35px;
+}
+
+.internet-page .ie-considerations article {
+    margin-bottom: 30px;
+}
+
+.internet-page .ie-considerations article:last-child {
+    margin-bottom: 0;
+}
+
+.internet-page .ie-considerations h4 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+
+    margin-bottom: 10px;
+}
+
+.internet-page .ie-considerations p {
+    color: var(--branco);
+
+    font-size: 16px;
+    font-weight: 400;
+}
+
+
+/* =====================================================
+   7. CARD INFORMATIVO — +1,4%
+
+   GEO: dado estatístico com referência verificável.
+   UX/UI: destaque numérico e divisão em duas colunas.
+   ===================================================== */
+
+.internet-page .ie-solution-banner {
+    width: 100%;
+
+    margin-top: 85px;
+    padding: 40px;
+
+    background-color: var(--azul-principal);
+
+    border: 2px solid var(--azul-destaque);
+    border-radius: 20px;
+
+    align-items: center;
+}
+
+
+/* Lado esquerdo do card */
+
+.internet-page .ie-banner-definition {
+    grid-column: span 6;
+
+    min-width: 0;
+
+    padding-right: 32px;
+}
+
+.internet-page .ie-banner-definition h3 {
+    color: var(--azul-secundario);
+
+    font-family: var(--fonte-principal);
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
+    margin-bottom: 20px;
+}
+
+.internet-page .ie-banner-definition p {
+    color: var(--branco);
+
+    font-family: var(--fonte-principal);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+
+/* Lado direito do card */
+
+.internet-page .ie-banner-result {
+    grid-column: span 6;
+
+    min-width: 0;
+
+    padding-left: 32px;
+
+    border-left: 1px solid var(--azul-destaque);
+}
+
+
+/* Porcentagem */
+
+.internet-page .ie-statistic {
+    display: block;
+
+    color: var(--azul-secundario);
+
+    font-family: var(--fonte-principal);
+    font-size: clamp(48px, 5vw, 80px);
+    font-weight: 700;
+    line-height: 1.1;
+
+    margin-bottom: 18px;
+}
+
+
+/* Descrição da estatística */
+
+.internet-page .ie-banner-result p {
+    color: var(--branco);
+
+    font-family: var(--fonte-principal);
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+
+/* Fonte da pesquisa */
+
+.internet-page .ie-statistic-source {
+    display: inline-block;
+
+    margin-top: 20px;
+
+    color: var(--azul-secundario);
+
+    font-family: var(--fonte-principal);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.internet-page .ie-statistic-source:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   8. PERGUNTAS FREQUENTES
+   GEO: respostas diretas e organizadas
+   ===================================================== */
+
+.internet-page .ie-faq {
+    width: 100%;
+
+    padding: 105px 0 120px;
+
+    background-color: var(--azul-principal);
+}
+
+.internet-page .ie-faq-grid {
+    align-items: start;
+}
+
+.internet-page .ie-faq-intro {
+    grid-column: 1 / span 5;
+}
+
+.internet-page .ie-faq-intro p {
+    color: var(--branco);
+    font-weight: 400;
+}
+
+.internet-page .ie-faq-list {
+    grid-column: 7 / span 6;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+/* Cards de perguntas frequentes */
+
+.internet-page .ie-faq-list article {
+    padding: 25px 28px;
+
+    background-color: rgba(192, 230, 253, 0.06);
+
+    border: 1px solid var(--azul-destaque);
+    border-radius: 14px;
+}
+
+.internet-page .ie-faq-list h3 {
+    color: var(--azul-secundario);
+
+    font-family: var(--fonte-principal);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+
+    margin-bottom: 14px;
+}
+
+.internet-page .ie-faq-list p {
+    color: var(--branco);
+
+    font-family: var(--fonte-principal);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   9. RODAPÉ
+
+   Estilos herdados da homepage:
+   .rodape
+   .rodape-container
+   .rodape-marca
+   .rodape-links
+   .rodape-copyright
+   ===================================================== */
+
+
+/* =====================================================
+   10. ACESSIBILIDADE
+   UX/UI: navegação por teclado
+   ===================================================== */
+
+.internet-page a:focus-visible {
+    outline: 3px solid var(--azul-secundario);
+    outline-offset: 4px;
+}
+
+.internet-page .cabecalho a:focus-visible {
+    outline-color: var(--azul-principal);
+}
+
+
+/* =====================================================
+   11. RESPONSIVIDADE — TABLET
+   Grid adaptado de 12 colunas
+   ===================================================== */
+
+@media (max-width: 1024px) {
+
+    .internet-page .ie-hero {
+        padding: 130px 0 80px;
+    }
+
+    .internet-page .ie-hero-grid,
+    .internet-page .ie-solution-grid,
+    .internet-page .ie-faq-grid {
+        gap: 18px;
+    }
+
+    .internet-page .ie-hero h1 {
+        font-size: 44px;
+    }
+
+    .internet-page .ie-hero-copy {
+        grid-column: span 6;
+    }
+
+    .internet-page .ie-hero-visual {
+        grid-column: 7 / span 6;
+    }
+
+    .internet-page .ie-hero-tags {
+        margin-top: 40px;
+        font-size: 10px;
+    }
+
+    .internet-page .ie-hero-visual figcaption {
+        font-size: 16px;
+        padding: 18px;
+    }
+
+    .internet-page .ie-solution,
+    .internet-page .ie-faq {
+        padding: 80px 0;
+    }
+
+    .internet-page .ie-solution-copy {
+        grid-column: span 6;
+    }
+
+    .internet-page .ie-considerations {
+        grid-column: 7 / span 6;
+    }
+
+    .internet-page .ie-solution-banner {
+        padding: 28px;
+    }
+
+    .internet-page .ie-banner-definition {
+        padding-right: 15px;
+    }
+
+    .internet-page .ie-banner-definition p {
+        font-size: 19px;
+    }
+
+    .internet-page .ie-banner-result {
+        padding-left: 15px;
+    }
+
+    .internet-page .ie-statistic {
+        font-size: 58px;
+    }
+
+    .internet-page .ie-faq-intro {
+        grid-column: span 5;
+    }
+
+    .internet-page .ie-faq-list {
+        grid-column: 6 / span 7;
+    }
+
+}
+
+
+/* =====================================================
+   12. RESPONSIVIDADE — CELULAR
+   Grid invisível de 4 colunas
+   ===================================================== */
+
+@media (max-width: 700px) {
+
+    .internet-page .ie-container {
+        width: calc(100% - 40px);
+    }
+
+    .internet-page .ie-hero {
+        padding: 145px 0 65px;
+    }
+
+    .internet-page .ie-hero-grid,
+    .internet-page .ie-solution-grid,
+    .internet-page .ie-faq-grid,
+    .internet-page .ie-solution-banner {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 28px;
+    }
+
+    .internet-page .ie-hero-copy,
+    .internet-page .ie-hero-visual,
+    .internet-page .ie-solution-copy,
+    .internet-page .ie-considerations,
+    .internet-page .ie-banner-definition,
+    .internet-page .ie-banner-result,
+    .internet-page .ie-faq-intro,
+    .internet-page .ie-faq-list {
+        grid-column: 1 / -1;
+    }
+
+    .internet-page .ie-breadcrumb {
+        font-size: 12px;
+        margin-bottom: 30px;
+    }
+
+    .internet-page .ie-eyebrow {
+        font-size: 12px;
+        margin-bottom: 18px;
+    }
+
+    .internet-page .ie-hero h1 {
+        font-size: 34px;
+        line-height: 1.15;
+    }
+
+    .internet-page h2 {
+        font-size: 30px;
+    }
+
+    .internet-page .ie-hero-description {
+        font-size: 16px;
+        margin-bottom: 28px;
+    }
+
+    .internet-page .ie-hero-actions .botao-principal {
+        width: 100%;
+        text-align: center;
+    }
+
+    .internet-page .ie-hero-tags {
+        margin-top: 30px;
+        gap: 8px;
+        font-size: 10px;
+    }
+
+    .internet-page .ie-hero-visual figcaption {
+        padding: 16px;
+        font-size: 15px;
+    }
+
+    .internet-page .ie-solution,
+    .internet-page .ie-faq {
+        padding: 65px 0;
+    }
+
+    .internet-page .ie-considerations {
+        padding-top: 0;
+    }
+
+    .internet-page .ie-considerations h3 {
+        font-size: 23px;
+        margin-bottom: 25px;
+    }
+
+    .internet-page .ie-solution-banner {
+        margin-top: 40px;
+        padding: 24px;
+    }
+
+    .internet-page .ie-banner-definition {
+        padding-right: 0;
+    }
+
+    .internet-page .ie-banner-definition h3 {
+        font-size: 16px;
+    }
+
+    .internet-page .ie-banner-definition p {
+        font-size: 18px;
+    }
+
+    .internet-page .ie-banner-result {
+        padding-left: 0;
+        padding-top: 25px;
+
+        border-left: none;
+        border-top: 1px solid var(--azul-destaque);
+    }
+
+    .internet-page .ie-statistic {
+        font-size: 48px;
+    }
+
+    .internet-page .ie-banner-result p {
+        font-size: 16px;
+    }
+
+    .internet-page .ie-statistic-source {
+        font-size: 11px;
+    }
+
+    .internet-page .ie-faq-list article {
+        padding: 20px;
+    }
+
+    .internet-page .ie-faq-list h3 {
+        font-size: 17px;
+    }
+
+    .internet-page .ie-faq-list p {
+        font-size: 15px;
+    }
+
+}

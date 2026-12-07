@@ -1,0 +1,832 @@
+
+/* =====================================================
+   B2NEX — CLOUD CORPORATIVA
+
+   Estilização exclusiva da página de serviço.
+
+   Fontes oficiais:
+   Agrandir Regular — 400
+   Agrandir Text Bold — 700
+
+   Identidade visual herdada do style.css.
+   Nenhuma regra interfere nas demais páginas.
+   ===================================================== */
+
+
+/* =====================================================
+   1. IDENTIDADE VISUAL E TIPOGRAFIA
+   ===================================================== */
+
+.cloud-page {
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+    font-synthesis: none;
+
+    background-color: var(--azul-principal);
+    color: var(--branco);
+}
+
+.cloud-page h1,
+.cloud-page h2,
+.cloud-page h3,
+.cloud-page h4,
+.cloud-page strong {
+    font-family: var(--fonte-principal);
+    font-weight: 700;
+    color: var(--azul-secundario);
+}
+
+.cloud-page p {
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.cloud-page h2 {
+    font-size: clamp(36px, 3vw, 54px);
+    line-height: 1.18;
+    margin-bottom: 28px;
+}
+
+.cloud-page .cl-eyebrow {
+    display: block;
+
+    color: var(--azul-secundario);
+
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    margin-bottom: 26px;
+}
+
+
+/* =====================================================
+   2. GRID E ESTRUTURA
+
+   UX/UI: grid invisível de 12 colunas.
+   Mesma largura das demais páginas.
+   ===================================================== */
+
+.cloud-page .cl-container {
+    width: calc(100% - (2 * var(--respiro-lateral)));
+    max-width: var(--largura-conteudo);
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cloud-page .cl-hero-grid,
+.cloud-page .cl-solution-grid,
+.cloud-page .cl-faq-grid,
+.cloud-page .cl-solution-banner {
+    display: grid;
+
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+
+    gap: 24px;
+}
+
+
+/* =====================================================
+   3. CABEÇALHO E BOTÕES
+
+   Componentes herdados do style.css:
+   .cabecalho
+   .marca-b2nex
+   .navegacao-principal
+   .botao-contato
+   .botao-principal
+   ===================================================== */
+
+
+/* =====================================================
+   4. BANNER PRINCIPAL
+   ===================================================== */
+
+.cloud-page .cl-hero {
+    width: 100%;
+
+    padding: 155px 0 110px;
+
+    background-color: var(--azul-principal);
+}
+
+
+/* Breadcrumb */
+
+.cloud-page .cl-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 45px;
+
+    color: var(--branco);
+
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.cloud-page .cl-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+
+/* Organização do conteúdo */
+
+.cloud-page .cl-hero-grid {
+    align-items: center;
+}
+
+.cloud-page .cl-hero-copy {
+    grid-column: 1 / span 6;
+    min-width: 0;
+}
+
+
+/* Título principal */
+
+.cloud-page .cl-hero h1 {
+    font-size: clamp(48px, 3.8vw, 68px);
+    font-weight: 700;
+    line-height: 1.15;
+
+    margin-bottom: 32px;
+}
+
+
+/* Descrição principal */
+
+.cloud-page .cl-hero-description {
+    max-width: 680px;
+
+    margin-bottom: 45px;
+
+    color: var(--branco);
+
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+
+/* Botão principal */
+
+.cloud-page .cl-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+/* Palavras-chave */
+
+.cloud-page .cl-hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+
+    margin-top: 65px;
+
+    color: var(--azul-secundario);
+
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+
+/* =====================================================
+   5. IMAGEM PRINCIPAL
+   ===================================================== */
+
+.cloud-page .cl-hero-visual {
+    grid-column: 7 / span 6;
+
+    position: relative;
+
+    width: 100%;
+    min-width: 0;
+
+    align-self: start;
+
+    margin: 0;
+}
+
+.cloud-page .cl-hero-visual img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: 1.09 / 1;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 18px;
+}
+
+
+/* Card sobreposto à imagem */
+
+.cloud-page .cl-hero-visual figcaption {
+    position: relative;
+
+    width: 80%;
+
+    margin: -55px auto 0;
+    padding: 22px 26px;
+
+    background-color: var(--azul-principal);
+
+    border: 1px solid var(--azul-destaque);
+    border-radius: 14px;
+
+    color: var(--azul-secundario);
+
+    font-family: var(--fonte-principal);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+
+/* =====================================================
+   6. A ABORDAGEM B2NEX
+   ===================================================== */
+
+.cloud-page .cl-solution {
+    width: 100%;
+
+    padding: 110px 0;
+
+    background-color: var(--azul-principal);
+}
+
+.cloud-page .cl-solution-grid {
+    align-items: start;
+}
+
+
+/* Coluna esquerda */
+
+.cloud-page .cl-solution-copy {
+    grid-column: 1 / span 6;
+    min-width: 0;
+}
+
+.cloud-page .cl-solution-copy h2 {
+    margin-bottom: 42px;
+}
+
+.cloud-page .cl-solution-copy p {
+    max-width: 660px;
+
+    color: var(--branco);
+
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+
+/* Coluna direita */
+
+.cloud-page .cl-considerations {
+    grid-column: 8 / span 5;
+
+    min-width: 0;
+
+    padding-top: 25px;
+}
+
+.cloud-page .cl-considerations h3 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.3;
+
+    margin-bottom: 42px;
+}
+
+.cloud-page .cl-considerations article {
+    margin-bottom: 34px;
+}
+
+.cloud-page .cl-considerations article:last-child {
+    margin-bottom: 0;
+}
+
+.cloud-page .cl-considerations h4 {
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.4;
+
+    margin-bottom: 12px;
+}
+
+.cloud-page .cl-considerations p {
+    color: var(--branco);
+
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   7. CARD INFORMATIVO — +33%
+
+   GEO: referência de pesquisa verificável.
+   UX/UI: destaque para a informação numérica.
+   ===================================================== */
+
+.cloud-page .cl-solution-banner {
+    width: 100%;
+
+    margin-top: 85px;
+    padding: 40px;
+
+    background-color: var(--azul-principal);
+
+    border: 2px solid var(--azul-destaque);
+    border-radius: 20px;
+
+    align-items: center;
+}
+
+
+/* Lado esquerdo do card */
+
+.cloud-page .cl-banner-definition {
+    grid-column: span 6;
+
+    min-width: 0;
+
+    padding-right: 32px;
+}
+
+.cloud-page .cl-banner-definition h3 {
+    color: var(--azul-secundario);
+
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
+    margin-bottom: 20px;
+}
+
+.cloud-page .cl-banner-definition p {
+    color: var(--branco);
+
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+
+/* Lado direito do card */
+
+.cloud-page .cl-banner-result {
+    grid-column: span 6;
+
+    min-width: 0;
+
+    padding-left: 32px;
+
+    border-left: 1px solid var(--azul-destaque);
+}
+
+
+/* Porcentagem em destaque */
+
+.cloud-page .cl-statistic {
+    display: block;
+
+    color: var(--azul-secundario);
+
+    font-family: var(--fonte-principal);
+    font-size: clamp(58px, 5vw, 90px);
+    font-weight: 700;
+    line-height: 1.1;
+
+    margin-bottom: 18px;
+}
+
+
+/* Descrição da estatística */
+
+.cloud-page .cl-banner-result p {
+    color: var(--branco);
+
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+
+/* Fonte da pesquisa */
+
+.cloud-page .cl-statistic-source {
+    display: inline-block;
+
+    margin-top: 28px;
+
+    color: var(--azul-secundario);
+
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.cloud-page .cl-statistic-source:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   8. PERGUNTAS FREQUENTES
+
+   GEO: perguntas objetivas e respostas visíveis.
+   ===================================================== */
+
+.cloud-page .cl-faq {
+    width: 100%;
+
+    padding: 105px 0 120px;
+
+    background-color: var(--azul-principal);
+}
+
+.cloud-page .cl-faq-grid {
+    align-items: start;
+}
+
+
+/* Introdução */
+
+.cloud-page .cl-faq-intro {
+    grid-column: 1 / span 5;
+}
+
+.cloud-page .cl-faq-intro h2 {
+    margin-bottom: 38px;
+}
+
+.cloud-page .cl-faq-intro p {
+    color: var(--branco);
+
+    font-size: 20px;
+    font-weight: 400;
+}
+
+
+/* Lista de perguntas */
+
+.cloud-page .cl-faq-list {
+    grid-column: 7 / span 6;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+/* Cards do FAQ */
+
+.cloud-page .cl-faq-list article {
+    padding: 30px;
+
+    background-color: rgba(192, 230, 253, 0.06);
+
+    border: 1px solid var(--azul-destaque);
+    border-radius: 14px;
+}
+
+.cloud-page .cl-faq-list h3 {
+    color: var(--azul-secundario);
+
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.4;
+
+    margin-bottom: 14px;
+}
+
+.cloud-page .cl-faq-list p {
+    color: var(--branco);
+
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   9. RODAPÉ
+
+   Estilos herdados diretamente do style.css:
+   .rodape
+   .rodape-container
+   .rodape-marca
+   .rodape-links
+   .rodape-copyright
+   ===================================================== */
+
+
+/* =====================================================
+   10. ACESSIBILIDADE
+
+   UX/UI: navegação por teclado.
+   ===================================================== */
+
+.cloud-page a:focus-visible {
+    outline: 3px solid var(--azul-secundario);
+    outline-offset: 4px;
+}
+
+.cloud-page .cabecalho a:focus-visible {
+    outline-color: var(--azul-principal);
+}
+
+
+/* =====================================================
+   11. RESPONSIVIDADE — TABLET
+
+   Grid adaptado de 12 colunas.
+   ===================================================== */
+
+@media (max-width: 1024px) {
+
+    .cloud-page .cl-hero {
+        padding: 130px 0 80px;
+    }
+
+    .cloud-page .cl-hero-grid,
+    .cloud-page .cl-solution-grid,
+    .cloud-page .cl-faq-grid,
+    .cloud-page .cl-solution-banner {
+        gap: 18px;
+    }
+
+    .cloud-page .cl-hero h1 {
+        font-size: 44px;
+    }
+
+    .cloud-page h2 {
+        font-size: 36px;
+    }
+
+    .cloud-page .cl-hero-copy {
+        grid-column: span 6;
+    }
+
+    .cloud-page .cl-hero-visual {
+        grid-column: 7 / span 6;
+    }
+
+    .cloud-page .cl-hero-description {
+        font-size: 18px;
+    }
+
+    .cloud-page .cl-hero-tags {
+        margin-top: 40px;
+        font-size: 11px;
+    }
+
+    .cloud-page .cl-hero-visual figcaption {
+        font-size: 16px;
+        padding: 18px;
+    }
+
+    .cloud-page .cl-solution,
+    .cloud-page .cl-faq {
+        padding: 80px 0;
+    }
+
+    .cloud-page .cl-solution-copy {
+        grid-column: span 6;
+    }
+
+    .cloud-page .cl-solution-copy p {
+        font-size: 17px;
+    }
+
+    .cloud-page .cl-considerations {
+        grid-column: 7 / span 6;
+    }
+
+    .cloud-page .cl-considerations h3 {
+        font-size: 26px;
+    }
+
+    .cloud-page .cl-considerations h4 {
+        font-size: 18px;
+    }
+
+    .cloud-page .cl-considerations p {
+        font-size: 16px;
+    }
+
+    .cloud-page .cl-solution-banner {
+        padding: 28px;
+    }
+
+    .cloud-page .cl-banner-definition {
+        padding-right: 15px;
+    }
+
+    .cloud-page .cl-banner-definition p {
+        font-size: 19px;
+    }
+
+    .cloud-page .cl-banner-result {
+        padding-left: 15px;
+    }
+
+    .cloud-page .cl-statistic {
+        font-size: 58px;
+    }
+
+    .cloud-page .cl-banner-result p {
+        font-size: 16px;
+    }
+
+    .cloud-page .cl-faq-intro {
+        grid-column: span 5;
+    }
+
+    .cloud-page .cl-faq-intro p {
+        font-size: 17px;
+    }
+
+    .cloud-page .cl-faq-list {
+        grid-column: 6 / span 7;
+    }
+
+    .cloud-page .cl-faq-list article {
+        padding: 24px;
+    }
+
+    .cloud-page .cl-faq-list h3 {
+        font-size: 18px;
+    }
+
+    .cloud-page .cl-faq-list p {
+        font-size: 16px;
+    }
+
+}
+
+
+/* =====================================================
+   12. RESPONSIVIDADE — CELULAR
+
+   Grid invisível de 4 colunas.
+   ===================================================== */
+
+@media (max-width: 700px) {
+
+    .cloud-page .cl-container {
+        width: calc(100% - 40px);
+    }
+
+    .cloud-page .cl-hero {
+        padding: 145px 0 65px;
+    }
+
+    .cloud-page .cl-hero-grid,
+    .cloud-page .cl-solution-grid,
+    .cloud-page .cl-faq-grid,
+    .cloud-page .cl-solution-banner {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 28px;
+    }
+
+    .cloud-page .cl-hero-copy,
+    .cloud-page .cl-hero-visual,
+    .cloud-page .cl-solution-copy,
+    .cloud-page .cl-considerations,
+    .cloud-page .cl-banner-definition,
+    .cloud-page .cl-banner-result,
+    .cloud-page .cl-faq-intro,
+    .cloud-page .cl-faq-list {
+        grid-column: 1 / -1;
+    }
+
+    .cloud-page .cl-breadcrumb {
+        font-size: 12px;
+        margin-bottom: 30px;
+    }
+
+    .cloud-page .cl-eyebrow {
+        font-size: 12px;
+        margin-bottom: 18px;
+    }
+
+    .cloud-page .cl-hero h1 {
+        font-size: 34px;
+        line-height: 1.15;
+    }
+
+    .cloud-page h2 {
+        font-size: 30px;
+    }
+
+    .cloud-page .cl-hero-description {
+        font-size: 16px;
+        margin-bottom: 28px;
+    }
+
+    .cloud-page .cl-hero-actions .botao-principal {
+        width: 100%;
+        text-align: center;
+    }
+
+    .cloud-page .cl-hero-tags {
+        margin-top: 30px;
+        gap: 8px;
+        font-size: 10px;
+    }
+
+    .cloud-page .cl-hero-visual figcaption {
+        padding: 16px;
+        font-size: 15px;
+    }
+
+    .cloud-page .cl-solution,
+    .cloud-page .cl-faq {
+        padding: 65px 0;
+    }
+
+    .cloud-page .cl-solution-copy h2 {
+        margin-bottom: 24px;
+    }
+
+    .cloud-page .cl-considerations {
+        padding-top: 0;
+    }
+
+    .cloud-page .cl-considerations h3 {
+        font-size: 23px;
+        margin-bottom: 25px;
+    }
+
+    .cloud-page .cl-solution-banner {
+        margin-top: 40px;
+        padding: 24px;
+    }
+
+    .cloud-page .cl-banner-definition {
+        padding-right: 0;
+    }
+
+    .cloud-page .cl-banner-definition h3 {
+        font-size: 16px;
+    }
+
+    .cloud-page .cl-banner-definition p {
+        font-size: 18px;
+    }
+
+    .cloud-page .cl-banner-result {
+        padding-left: 0;
+        padding-top: 25px;
+
+        border-left: none;
+        border-top: 1px solid var(--azul-destaque);
+    }
+
+    .cloud-page .cl-statistic {
+        font-size: 48px;
+    }
+
+    .cloud-page .cl-banner-result p {
+        font-size: 16px;
+    }
+
+    .cloud-page .cl-statistic-source {
+        font-size: 11px;
+    }
+
+    .cloud-page .cl-faq-intro h2 {
+        margin-bottom: 24px;
+    }
+
+    .cloud-page .cl-faq-list article {
+        padding: 20px;
+    }
+
+    .cloud-page .cl-faq-list h3 {
+        font-size: 17px;
+    }
+
+    .cloud-page .cl-faq-list p {
+        font-size: 15px;
+    }
+
+}
