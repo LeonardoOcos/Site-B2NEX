@@ -1,0 +1,824 @@
+
+/* =====================================================
+   B2NEX — CIBERSEGURANÇA
+
+   Estilização exclusiva da página de serviço.
+
+   Fontes oficiais:
+   Agrandir Regular — 400
+   Agrandir Text Bold — 700
+
+   Identidade visual herdada do style.css.
+   ===================================================== */
+
+
+/* =====================================================
+   1. IDENTIDADE VISUAL E TIPOGRAFIA
+   ===================================================== */
+
+.ciber-page {
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+    font-synthesis: none;
+
+    background-color: var(--azul-principal);
+    color: var(--branco);
+}
+
+.ciber-page h1,
+.ciber-page h2,
+.ciber-page h3,
+.ciber-page h4,
+.ciber-page strong {
+    font-family: var(--fonte-principal);
+    font-weight: 700;
+    color: var(--azul-secundario);
+}
+
+.ciber-page p {
+    font-family: var(--fonte-principal);
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.ciber-page h2 {
+    font-size: clamp(36px, 3vw, 54px);
+    line-height: 1.18;
+    margin-bottom: 28px;
+}
+
+.ciber-page .cs-eyebrow {
+    display: block;
+
+    color: var(--azul-secundario);
+
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    margin-bottom: 26px;
+}
+
+
+/* =====================================================
+   2. GRID E ESTRUTURA
+
+   UX/UI: grid invisível de 12 colunas.
+   Mesma largura das demais páginas.
+   ===================================================== */
+
+.ciber-page .cs-container {
+    width: calc(100% - (2 * var(--respiro-lateral)));
+    max-width: var(--largura-conteudo);
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ciber-page .cs-hero-grid,
+.ciber-page .cs-solution-grid,
+.ciber-page .cs-faq-grid,
+.ciber-page .cs-solution-banner {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 24px;
+}
+
+
+/* =====================================================
+   3. CABEÇALHO E BOTÕES
+
+   Componentes herdados do style.css:
+   .cabecalho
+   .marca-b2nex
+   .navegacao-principal
+   .botao-contato
+   .botao-principal
+   ===================================================== */
+
+
+/* =====================================================
+   4. BANNER PRINCIPAL
+   ===================================================== */
+
+.ciber-page .cs-hero {
+    width: 100%;
+
+    padding: 155px 0 110px;
+
+    background-color: var(--azul-principal);
+}
+
+
+/* Breadcrumb */
+
+.ciber-page .cs-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 45px;
+
+    color: var(--branco);
+
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.ciber-page .cs-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+
+/* Organização do conteúdo */
+
+.ciber-page .cs-hero-grid {
+    align-items: center;
+}
+
+.ciber-page .cs-hero-copy {
+    grid-column: 1 / span 6;
+    min-width: 0;
+}
+
+
+/* Título principal */
+
+.ciber-page .cs-hero h1 {
+    font-size: clamp(48px, 3.8vw, 68px);
+    font-weight: 700;
+    line-height: 1.15;
+
+    margin-bottom: 32px;
+}
+
+
+/* Descrição principal */
+
+.ciber-page .cs-hero-description {
+    max-width: 680px;
+
+    margin-bottom: 45px;
+
+    color: var(--branco);
+
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+
+/* Botão principal */
+
+.ciber-page .cs-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+/* Palavras-chave */
+
+.ciber-page .cs-hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+
+    margin-top: 65px;
+
+    color: var(--azul-secundario);
+
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+
+/* =====================================================
+   5. IMAGEM PRINCIPAL
+   ===================================================== */
+
+.ciber-page .cs-hero-visual {
+    grid-column: 7 / span 6;
+
+    position: relative;
+
+    width: 100%;
+    min-width: 0;
+
+    align-self: start;
+
+    margin: 0;
+}
+
+.ciber-page .cs-hero-visual img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: 1.09 / 1;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 18px;
+}
+
+
+/* Card sobreposto à imagem */
+
+.ciber-page .cs-hero-visual figcaption {
+    position: relative;
+
+    width: 80%;
+
+    margin: -55px auto 0;
+    padding: 22px 26px;
+
+    background-color: var(--azul-principal);
+
+    border: 1px solid var(--azul-destaque);
+    border-radius: 14px;
+
+    color: var(--azul-secundario);
+
+    font-family: var(--fonte-principal);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+
+/* =====================================================
+   6. A ABORDAGEM B2NEX
+   ===================================================== */
+
+.ciber-page .cs-solution {
+    width: 100%;
+
+    padding: 110px 0;
+
+    background-color: var(--azul-principal);
+}
+
+.ciber-page .cs-solution-grid {
+    align-items: start;
+}
+
+
+/* Coluna esquerda */
+
+.ciber-page .cs-solution-copy {
+    grid-column: 1 / span 6;
+    min-width: 0;
+}
+
+.ciber-page .cs-solution-copy h2 {
+    margin-bottom: 42px;
+}
+
+.ciber-page .cs-solution-copy p {
+    max-width: 660px;
+
+    color: var(--branco);
+
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+
+/* Coluna direita */
+
+.ciber-page .cs-considerations {
+    grid-column: 8 / span 5;
+
+    min-width: 0;
+    padding-top: 25px;
+}
+
+.ciber-page .cs-considerations h3 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.3;
+
+    margin-bottom: 42px;
+}
+
+.ciber-page .cs-considerations article {
+    margin-bottom: 34px;
+}
+
+.ciber-page .cs-considerations article:last-child {
+    margin-bottom: 0;
+}
+
+.ciber-page .cs-considerations h4 {
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.4;
+
+    margin-bottom: 12px;
+}
+
+.ciber-page .cs-considerations p {
+    color: var(--branco);
+
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   7. CARD INFORMATIVO — US$ 4,44 MI
+
+   GEO: referência de pesquisa verificável.
+   UX/UI: destaque para a informação numérica.
+   ===================================================== */
+
+.ciber-page .cs-solution-banner {
+    width: 100%;
+
+    margin-top: 85px;
+    padding: 40px;
+
+    background-color: var(--azul-principal);
+
+    border: 2px solid var(--azul-destaque);
+    border-radius: 20px;
+
+    align-items: center;
+}
+
+
+/* Lado esquerdo */
+
+.ciber-page .cs-banner-definition {
+    grid-column: span 6;
+
+    min-width: 0;
+
+    padding-right: 32px;
+}
+
+.ciber-page .cs-banner-definition h3 {
+    color: var(--azul-secundario);
+
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
+    margin-bottom: 20px;
+}
+
+.ciber-page .cs-banner-definition p {
+    color: var(--branco);
+
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+
+/* Lado direito */
+
+.ciber-page .cs-banner-result {
+    grid-column: span 6;
+
+    min-width: 0;
+
+    padding-left: 32px;
+
+    border-left: 1px solid var(--azul-destaque);
+}
+
+
+/* Valor em destaque */
+
+.ciber-page .cs-statistic {
+    display: block;
+
+    color: var(--azul-secundario);
+
+    font-family: var(--fonte-principal);
+    font-size: clamp(44px, 4vw, 76px);
+    font-weight: 700;
+    line-height: 1.15;
+
+    margin-bottom: 18px;
+}
+
+
+/* Descrição da estatística */
+
+.ciber-page .cs-banner-result p {
+    color: var(--branco);
+
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+
+/* Fonte da pesquisa */
+
+.ciber-page .cs-statistic-source {
+    display: inline-block;
+
+    margin-top: 28px;
+
+    color: var(--azul-secundario);
+
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.ciber-page .cs-statistic-source:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================================
+   8. PERGUNTAS FREQUENTES
+
+   GEO: perguntas objetivas e respostas visíveis.
+   ===================================================== */
+
+.ciber-page .cs-faq {
+    width: 100%;
+
+    padding: 105px 0 120px;
+
+    background-color: var(--azul-principal);
+}
+
+.ciber-page .cs-faq-grid {
+    align-items: start;
+}
+
+
+/* Introdução */
+
+.ciber-page .cs-faq-intro {
+    grid-column: 1 / span 5;
+}
+
+.ciber-page .cs-faq-intro h2 {
+    margin-bottom: 38px;
+}
+
+.ciber-page .cs-faq-intro p {
+    color: var(--branco);
+
+    font-size: 20px;
+    font-weight: 400;
+}
+
+
+/* Lista de perguntas */
+
+.ciber-page .cs-faq-list {
+    grid-column: 7 / span 6;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+/* Cards do FAQ */
+
+.ciber-page .cs-faq-list article {
+    padding: 30px;
+
+    background-color: rgba(192, 230, 253, 0.06);
+
+    border: 1px solid var(--azul-destaque);
+    border-radius: 14px;
+}
+
+.ciber-page .cs-faq-list h3 {
+    color: var(--azul-secundario);
+
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.4;
+
+    margin-bottom: 14px;
+}
+
+.ciber-page .cs-faq-list p {
+    color: var(--branco);
+
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   9. RODAPÉ
+
+   Estilos herdados diretamente do style.css:
+   .rodape
+   .rodape-container
+   .rodape-marca
+   .rodape-links
+   .rodape-copyright
+   ===================================================== */
+
+
+/* =====================================================
+   10. ACESSIBILIDADE
+   ===================================================== */
+
+.ciber-page a:focus-visible {
+    outline: 3px solid var(--azul-secundario);
+    outline-offset: 4px;
+}
+
+.ciber-page .cabecalho a:focus-visible {
+    outline-color: var(--azul-principal);
+}
+
+
+/* =====================================================
+   11. RESPONSIVIDADE — TABLET
+   Grid adaptado de 12 colunas
+   ===================================================== */
+
+@media (max-width: 1024px) {
+
+    .ciber-page .cs-hero {
+        padding: 130px 0 80px;
+    }
+
+    .ciber-page .cs-hero-grid,
+    .ciber-page .cs-solution-grid,
+    .ciber-page .cs-faq-grid,
+    .ciber-page .cs-solution-banner {
+        gap: 18px;
+    }
+
+    .ciber-page .cs-hero h1 {
+        font-size: 44px;
+    }
+
+    .ciber-page h2 {
+        font-size: 36px;
+    }
+
+    .ciber-page .cs-hero-copy {
+        grid-column: span 6;
+    }
+
+    .ciber-page .cs-hero-visual {
+        grid-column: 7 / span 6;
+    }
+
+    .ciber-page .cs-hero-description {
+        font-size: 18px;
+    }
+
+    .ciber-page .cs-hero-tags {
+        margin-top: 40px;
+        font-size: 11px;
+    }
+
+    .ciber-page .cs-hero-visual figcaption {
+        font-size: 16px;
+        padding: 18px;
+    }
+
+    .ciber-page .cs-solution,
+    .ciber-page .cs-faq {
+        padding: 80px 0;
+    }
+
+    .ciber-page .cs-solution-copy {
+        grid-column: span 6;
+    }
+
+    .ciber-page .cs-solution-copy p {
+        font-size: 17px;
+    }
+
+    .ciber-page .cs-considerations {
+        grid-column: 7 / span 6;
+    }
+
+    .ciber-page .cs-considerations h3 {
+        font-size: 26px;
+    }
+
+    .ciber-page .cs-considerations h4 {
+        font-size: 18px;
+    }
+
+    .ciber-page .cs-considerations p {
+        font-size: 16px;
+    }
+
+    .ciber-page .cs-solution-banner {
+        padding: 28px;
+    }
+
+    .ciber-page .cs-banner-definition {
+        padding-right: 15px;
+    }
+
+    .ciber-page .cs-banner-definition p {
+        font-size: 19px;
+    }
+
+    .ciber-page .cs-banner-result {
+        padding-left: 15px;
+    }
+
+    .ciber-page .cs-statistic {
+        font-size: 44px;
+    }
+
+    .ciber-page .cs-banner-result p {
+        font-size: 16px;
+    }
+
+    .ciber-page .cs-faq-intro {
+        grid-column: span 5;
+    }
+
+    .ciber-page .cs-faq-intro p {
+        font-size: 17px;
+    }
+
+    .ciber-page .cs-faq-list {
+        grid-column: 6 / span 7;
+    }
+
+    .ciber-page .cs-faq-list article {
+        padding: 24px;
+    }
+
+    .ciber-page .cs-faq-list h3 {
+        font-size: 18px;
+    }
+
+    .ciber-page .cs-faq-list p {
+        font-size: 16px;
+    }
+
+}
+
+
+/* =====================================================
+   12. RESPONSIVIDADE — CELULAR
+   Grid invisível de 4 colunas
+   ===================================================== */
+
+@media (max-width: 700px) {
+
+    .ciber-page .cs-container {
+        width: calc(100% - 40px);
+    }
+
+    .ciber-page .cs-hero {
+        padding: 145px 0 65px;
+    }
+
+    .ciber-page .cs-hero-grid,
+    .ciber-page .cs-solution-grid,
+    .ciber-page .cs-faq-grid,
+    .ciber-page .cs-solution-banner {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 28px;
+    }
+
+    .ciber-page .cs-hero-copy,
+    .ciber-page .cs-hero-visual,
+    .ciber-page .cs-solution-copy,
+    .ciber-page .cs-considerations,
+    .ciber-page .cs-banner-definition,
+    .ciber-page .cs-banner-result,
+    .ciber-page .cs-faq-intro,
+    .ciber-page .cs-faq-list {
+        grid-column: 1 / -1;
+    }
+
+    .ciber-page .cs-breadcrumb {
+        font-size: 12px;
+        margin-bottom: 30px;
+    }
+
+    .ciber-page .cs-eyebrow {
+        font-size: 12px;
+        margin-bottom: 18px;
+    }
+
+    .ciber-page .cs-hero h1 {
+        font-size: 34px;
+        line-height: 1.15;
+    }
+
+    .ciber-page h2 {
+        font-size: 30px;
+    }
+
+    .ciber-page .cs-hero-description {
+        font-size: 16px;
+        margin-bottom: 28px;
+    }
+
+    .ciber-page .cs-hero-actions .botao-principal {
+        width: 100%;
+        text-align: center;
+    }
+
+    .ciber-page .cs-hero-tags {
+        margin-top: 30px;
+        gap: 8px;
+        font-size: 10px;
+    }
+
+    .ciber-page .cs-hero-visual figcaption {
+        padding: 16px;
+        font-size: 15px;
+    }
+
+    .ciber-page .cs-solution,
+    .ciber-page .cs-faq {
+        padding: 65px 0;
+    }
+
+    .ciber-page .cs-solution-copy h2 {
+        margin-bottom: 24px;
+    }
+
+    .ciber-page .cs-considerations {
+        padding-top: 0;
+    }
+
+    .ciber-page .cs-considerations h3 {
+        font-size: 23px;
+        margin-bottom: 25px;
+    }
+
+    .ciber-page .cs-solution-banner {
+        margin-top: 40px;
+        padding: 24px;
+    }
+
+    .ciber-page .cs-banner-definition {
+        padding-right: 0;
+    }
+
+    .ciber-page .cs-banner-definition h3 {
+        font-size: 16px;
+    }
+
+    .ciber-page .cs-banner-definition p {
+        font-size: 18px;
+    }
+
+    .ciber-page .cs-banner-result {
+        padding-left: 0;
+        padding-top: 25px;
+
+        border-left: none;
+        border-top: 1px solid var(--azul-destaque);
+    }
+
+    .ciber-page .cs-statistic {
+        font-size: clamp(34px, 9vw, 48px);
+    }
+
+    .ciber-page .cs-banner-result p {
+        font-size: 16px;
+    }
+
+    .ciber-page .cs-statistic-source {
+        font-size: 11px;
+    }
+
+    .ciber-page .cs-faq-intro h2 {
+        margin-bottom: 24px;
+    }
+
+    .ciber-page .cs-faq-list article {
+        padding: 20px;
+    }
+
+    .ciber-page .cs-faq-list h3 {
+        font-size: 17px;
+    }
+
+    .ciber-page .cs-faq-list p {
+        font-size: 15px;
+    }
+
+}

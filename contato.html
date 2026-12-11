@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B2Nex</title>
+    <link rel="icon" type="image/png" href="Imagens/favicon-b2nex.png?v=3">
+    <!-- SEO ON-PAGE: título e descrição exclusivos -->
+
+    <meta name="description" content="Entre em contato com a B2Nex para conhecer soluções de Internet Empresarial, Cibersegurança e Cloud para sua empresa no Grande ABC e em São Paulo.">
+    <!-- SEO TÉCNICO -->
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="B2Nex">
+
+    <!-- CSS GLOBAL E CSS EXCLUSIVO -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contato.css">
+
+    <!-- SEO E GEO: dados estruturados da página de contato -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "name": "Contato Comercial — B2Nex",
+        "description": "Página de contato comercial para empresas interessadas em soluções de conectividade, segurança digital e cloud.",
+        "mainEntity": {
+            "@type": "Organization",
+            "name": "B2Nex"
+        }
+    }
+    </script>
+
+    <!-- CHATBOT B2NEX -->
+    <link rel="stylesheet" href="chatbot.css">
+</head>
+
+
+<body class="contato-page">
+
+
+    <!-- =========================================
+         CABEÇALHO PRINCIPAL
+         UX/UI: mesmo componente da homepage
+         SEO: links internos
+         ========================================= -->
+
+    <header id="inicio" class="cabecalho">
+
+        <a href="index.html"
+           class="marca-b2nex"
+           aria-label="B2Nex - Página inicial">
+
+            <img src="Imagens/logo-b2nex.png" alt="B2Nex">
+
+        </a>
+
+
+        <nav class="navegacao-principal"
+             aria-label="Navegação principal">
+
+            <a href="index.html#solucoes">Soluções</a>
+
+            <a href="index.html#sobre">Sobre nós</a>
+
+            <a href="index.html#conteudos">Conteúdos</a>
+
+            <a href="contato.html"
+               aria-current="page">
+                Contato
+            </a>
+
+            <a href="contato.html"
+               class="botao-contato">
+
+                Fale com a B2Nex
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+
+        <!-- =========================================
+             CONTATO COMERCIAL
+
+             UX/UI: grid de 12 colunas
+             CRO: formulário de conversão
+             SEO: conteúdo específico da página
+             ========================================= -->
+
+        <section class="ct-section">
+
+            <div class="ct-container">
+
+
+                <!-- SEO: breadcrumb e navegação -->
+
+                <nav class="ct-breadcrumb"
+                     aria-label="Localização na página">
+
+                    <a href="index.html">Início</a>
+
+                    <span aria-hidden="true">/</span>
+
+                    <span aria-current="page">
+                        Contato
+                    </span>
+
+                </nav>
+
+
+                <div class="ct-grid">
+
+
+                    <!-- =================================
+                         COLUNA ESQUERDA
+                         GEO: comunicação clara e objetiva
+                         ================================= -->
+
+                    <div class="ct-intro">
+
+                        <span class="ct-eyebrow">
+
+                            CONTATO COMERCIAL
+
+                        </span>
+
+
+                        <h1>
+
+                            Fale com um especialista.
+
+                        </h1>
+
+
+                        <p>
+
+                            Conte o que sua empresa precisa.
+                            A equipe B2Nex pode ajudar você
+                            a avaliar a solução mais adequada
+                            à sua operação.
+
+                        </p>
+
+
+                        <div class="ct-line"
+                             aria-hidden="true">
+                        </div>
+
+                    </div>
+
+
+                    <!-- =================================
+                         COLUNA DIREITA — FORMULÁRIO
+
+                         CRO: redução de barreiras de contato
+                         UX/UI: campos organizados em colunas
+                         Acessibilidade: labels associados
+                         ================================= -->
+
+                    <div class="ct-form-card">
+
+                        <h2>
+
+                            Como podemos ajudar?
+
+                        </h2>
+
+
+                        <p class="ct-form-description">
+
+                            Preencha os campos abaixo para
+                            iniciar a conversa.
+
+                        </p>
+
+
+                        <form id="form-contato"
+                              class="ct-form"
+                              method="post">
+
+
+                            <!-- NOME COMPLETO -->
+
+                            <div class="ct-field">
+
+                                <label for="nome">
+
+                                    Nome completo
+
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="nome"
+                                    name="nome"
+                                    placeholder="Seu nome"
+                                    autocomplete="name"
+                                    maxlength="120"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- E-MAIL CORPORATIVO -->
+
+                            <div class="ct-field">
+
+                                <label for="email">
+
+                                    E-mail corporativo
+
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="nome@empresa.com.br"
+                                    autocomplete="email"
+                                    maxlength="200"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- EMPRESA -->
+
+                            <div class="ct-field">
+
+                                <label for="empresa">
+
+                                    Empresa
+
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="empresa"
+                                    name="empresa"
+                                    placeholder="Nome da empresa"
+                                    autocomplete="organization"
+                                    maxlength="150"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- SOLUÇÃO DE INTERESSE -->
+
+                            <div class="ct-field">
+
+                                <label for="solucao">
+
+                                    Solução de interesse
+
+                                </label>
+
+                                <select
+                                    id="solucao"
+                                    name="solucao"
+                                    required
+                                >
+
+                                    <option value="" disabled selected>
+                                        Selecione uma opção
+                                    </option>
+
+                                    <option value="internet">
+                                        Internet Empresarial
+                                    </option>
+
+                                    <option value="ciberseguranca">
+                                        Cibersegurança
+                                    </option>
+
+                                    <option value="cloud">
+                                        Cloud
+                                    </option>
+
+                                    <option value="varias">
+                                        Mais de uma solução
+                                    </option>
+
+                                    <option value="orientacao">
+                                        Preciso de orientação
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <!-- MENSAGEM -->
+
+                            <div class="ct-field ct-field-full">
+
+                                <label for="mensagem">
+
+                                    Mensagem (opcional)
+
+                                </label>
+
+                                <textarea
+                                    id="mensagem"
+                                    name="mensagem"
+                                    placeholder="Descreva brevemente o que a sua empresa precisa."
+                                    rows="4"
+                                    maxlength="2000"
+                                ></textarea>
+
+                            </div>
+
+
+                            <!-- CRO: botão de conversão -->
+
+                            <div class="ct-form-actions">
+
+                                <button
+                                    type="submit"
+                                    class="ct-submit"
+                                    id="botao-enviar"
+                                    disabled
+                                >
+
+                                    Enviar
+
+                                </button>
+
+                                <p class="ct-form-note">
+                                    Formulário demonstrativo.
+                                </p>
+
+                            </div>
+
+
+                            <!-- ACESSIBILIDADE: feedback do formulário -->
+
+                            <p
+                                id="form-status"
+                                class="ct-form-status"
+                                role="status"
+                                aria-live="polite"
+                            ></p>
+
+
+                            <noscript>
+                                Ative o JavaScript para testar o formulário.
+                            </noscript>
+
+                        </form>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =========================================
+         RODAPÉ
+
+         UX/UI: identidade visual compartilhada
+         SEO: links internos entre serviços
+         ========================================= -->
+
+    <footer class="rodape ct-footer">
+
+        <div class="ct-container ct-footer-grid">
+
+
+            <!-- MARCA -->
+
+            <div class="ct-footer-brand">
+
+                <a href="index.html"
+                   class="rodape-marca"
+                   aria-label="B2Nex - Página inicial">
+
+                    <img src="Imagens/logo-b2nex.png" alt="B2Nex">
+
+                </a>
+
+                <p>
+
+                    Conectividade, segurança e cloud
+                    para empresas.
+
+                </p>
+
+            </div>
+
+
+            <!-- SOLUÇÕES -->
+
+            <div class="ct-footer-solutions">
+
+                <h3>SOLUÇÕES</h3>
+
+                <nav aria-label="Soluções B2Nex">
+
+                    <a href="internet-empresarial.html">
+                        Internet Empresarial
+                    </a>
+
+                    <span aria-hidden="true">•</span>
+
+                    <a href="ciberseguranca.html">
+                        Cibersegurança
+                    </a>
+
+                    <span aria-hidden="true">•</span>
+
+                    <a href="cloud.html">
+                        Cloud
+                    </a>
+
+                </nav>
+
+            </div>
+
+
+            <!-- INSTITUCIONAL -->
+
+            <div class="ct-footer-institutional">
+
+                <h3>INSTITUCIONAL</h3>
+
+                <nav aria-label="Links institucionais">
+
+                    <a href="index.html#sobre">
+                        Sobre nós
+                    </a>
+
+                    <span aria-hidden="true">•</span>
+
+                    <a href="index.html#conteudos">
+                        Conteúdos
+                    </a>
+
+                    <span aria-hidden="true">•</span>
+
+                    <a href="contato.html">
+                        Contato
+                    </a>
+
+                </nav>
+
+            </div>
+
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         JAVASCRIPT — VALIDAÇÃO DEMONSTRATIVA
+
+         UX/UI: feedback após preenchimento.
+         O formulário ainda não possui servidor
+         ou serviço de envio conectado.
+         ========================================= -->
+
+    <script>
+
+        const formulario = document.getElementById("form-contato");
+
+        const statusFormulario = document.getElementById("form-status");
+
+        const botaoEnviar = document.getElementById("botao-enviar");
+
+
+        formulario.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            statusFormulario.textContent =
+                "Formulário preenchido corretamente! Esta versão é demonstrativa e ainda não envia mensagens.";
+
+            statusFormulario.classList.add("ct-status-visible");
+
+        });
+
+
+        formulario.addEventListener("input", function() {
+
+            statusFormulario.textContent = "";
+
+            statusFormulario.classList.remove("ct-status-visible");
+
+        });
+
+
+        botaoEnviar.disabled = false;
+
+    </script>
+
+
+    <!-- ASSISTENTE VIRTUAL B2NEX -->
+    <script src="chatbot.js"></script>
+
+    <!-- MENU RESPONSIVO B2NEX -->
+    <script src="menu.js"></script>
+</body>
+</html>
