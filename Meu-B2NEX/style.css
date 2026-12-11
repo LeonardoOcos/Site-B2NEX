@@ -2404,3 +2404,9 @@ html {
     }
 
 }
+/* Logo branco no rodapé */
+.rodape-marca img,
+.footer .logo img,
+footer img[src$="/logo-b2nex.png"] {
+    filter: brightness(0) invert(1);
+}
